@@ -1,0 +1,149 @@
+[
+  {
+    "objectID": "ai-feedback.html#we-are-drowning-in-feedback",
+    "href": "ai-feedback.html#we-are-drowning-in-feedback",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "We are drowning in feedback!",
+    "text": "We are drowning in feedback!\n\n\n\n\n\nAudio Feedback from Teachers summarised by AI: Individualised comments for every student.\nThe AI “Chloe” Reports: Direct feedback on multiple writing features (describing places, people, vocabulary) for every student.\nInstructional Resources: Personalized multiple-choice questions and instructional guides on capitals, run-ons, and vocabulary.\nTeacher Reports: Detailed analysis of the writing of every pupil.\nThe “Examiner” Summaries: AI-generated deep dives into general, strongest, and weakest responses — at class, school, and national level."
+  },
+  {
+    "objectID": "ai-feedback.html#screenshots",
+    "href": "ai-feedback.html#screenshots",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Screenshots",
+    "text": "Screenshots"
+  },
+  {
+    "objectID": "ai-feedback.html#are-pupils-learning-through-feedback",
+    "href": "ai-feedback.html#are-pupils-learning-through-feedback",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Are Pupils Learning through Feedback?",
+    "text": "Are Pupils Learning through Feedback?\n\n\nDeepMind Study\ngoo.gle/LearnLM-Nov25\n\nOur Research\nsubstack.nomoremarking.com"
+  },
+  {
+    "objectID": "ai-feedback.html#deepmind-study-method",
+    "href": "ai-feedback.html#deepmind-study-method",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "DeepMind Study: Method",
+    "text": "DeepMind Study: Method\n\n5 UK secondary schools using the Eedi maths platform\nStudents chatted with a tutor after getting a question wrong\n\n\n\nCondition 1\nHuman tutor\n\nCondition 2\nLLM tutor (human-supervised)\n\nCondition 3\nStatic pre-written hint"
+  },
+  {
+    "objectID": "ai-feedback.html#deepmind-study-measurement",
+    "href": "ai-feedback.html#deepmind-study-measurement",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "DeepMind Study: Measurement",
+    "text": "DeepMind Study: Measurement\nEffectiveness measured three ways:\n\nSame question immediately after intervention\nFollow-up chat → two attempts at a new question on the same topic\nSuccess on the first question of the next unit"
+  },
+  {
+    "objectID": "ai-feedback.html#deepmind-study-results",
+    "href": "ai-feedback.html#deepmind-study-results",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "DeepMind Study: Results",
+    "text": "DeepMind Study: Results\n\n\n\nCondition\nSolved on 2nd attempt\n\n\n\n\nHuman tutor\n91.2% [88.5%, 93.6%]\n\n\nLearnLM (supervised)\n93.0% [90.4%, 95.3%]\n\n\nStatic hint\n65.4% [63.8%, 66.9%]\n\n\n\n\nAI tutoring was as effective as human tutoring — both far outperformed static hints."
+  },
+  {
+    "objectID": "ai-feedback.html#our-own-study",
+    "href": "ai-feedback.html#our-own-study",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Our Own Study",
+    "text": "Our Own Study\n\n2,881 Year 6 pupils (aged 10–11)\nPre-test\nFeedback\nPost-test"
+  },
+  {
+    "objectID": "ai-feedback.html#pre-test",
+    "href": "ai-feedback.html#pre-test",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Pre-test",
+    "text": "Pre-test\n\nStudents write a story in standardised conditions, without assistance\nAssessed using Comparative Judgement by human teachers"
+  },
+  {
+    "objectID": "ai-feedback.html#feedback",
+    "href": "ai-feedback.html#feedback",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Feedback",
+    "text": "Feedback\nStudents receive an automated, personalised workbook with:\n\nA paragraph of written feedback (teacher audio, processed by AI)\nA checklist of writing features (AI-generated)\nMultiple-choice questions on a writing aspect, with a short instructional resource\n\nThe exact MCQs depend on their standardised score"
+  },
+  {
+    "objectID": "ai-feedback.html#post-test-redraft",
+    "href": "ai-feedback.html#post-test-redraft",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Post-test Redraft",
+    "text": "Post-test Redraft\n\n~1 month later, students rewrite their story\nReassessed using Comparative Judgement\nChange in score is measured"
+  },
+  {
+    "objectID": "ai-feedback.html#overall-results",
+    "href": "ai-feedback.html#overall-results",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Overall Results",
+    "text": "Overall Results\nWhat percentage of pupils do you expect to improve their scores?\n\n\nCorrelation between assessments: 0.67\nMean score rose from 546 → 557 (+11 scaled score points)\nEffect size: 0.34\n62% of pupils improved their score"
+  },
+  {
+    "objectID": "ai-feedback.html#our-ai-feedback-approach",
+    "href": "ai-feedback.html#our-ai-feedback-approach",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Our AI Feedback Approach",
+    "text": "Our AI Feedback Approach\n\nFocus on questions not explanations\nTrained on pedagogical approach\nTargeted to ability\nPersonalise"
+  },
+  {
+    "objectID": "ai-feedback.html#focus-on-questions-not-explanations",
+    "href": "ai-feedback.html#focus-on-questions-not-explanations",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Focus on questions not explanations",
+    "text": "Focus on questions not explanations\n\n\nExplanation\nTo make your place descriptions even better, try adding details about what Emma saw, heard, or felt in Ancient Greece. For example, you could tell us what the buildings looked like, if it was sunny or windy, or what sounds were around her.\n\nQuestion\n(Gap Fill) Emma stepped out of the time machine and looked around Ancient Greece. The air felt ______, and she could hear ______ in the distance.\n\nwarm and dusty; sandals tapping on stone streets\n\ncold and snowy; waves crashing against ice\n\nhot and humid; jungle birds calling\n\ncool and foggy; car horns blaring\n\ndry and smoky; fireworks popping overhead"
+  },
+  {
+    "objectID": "ai-feedback.html#trained-on-pedagogical-approach",
+    "href": "ai-feedback.html#trained-on-pedagogical-approach",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Trained on pedagogical approach",
+    "text": "Trained on pedagogical approach\n\nOur focus is on sentence-level work and instruction\n\n\n\nFeedback\nDescribing Places: You did a nice job starting your writing with “In the summer breeze” …\n\nQuestion\n(Run-ons) Only one of the following is a correct sentence. Can you find it?\n\nHe conjured a breeze it smelled of summer.\n\nThe charm flared I stepped back.\n\nThe sorcerer appeared at once I gasped.\n\nThe lanterns glowed. We felt enchanted.\n\nThe air turned warm quickly it lifted my cloak."
+  },
+  {
+    "objectID": "ai-feedback.html#targeted-to-ability",
+    "href": "ai-feedback.html#targeted-to-ability",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Targeted to ability",
+    "text": "Targeted to ability\n\n\nHighest Grade\n(Logic & Inference) The trapped person speaks through a walkie-talkie. Which detail best implies they are nervous and impatient without directly saying it?\n\nTheir voice came in short bursts, words clipped, and the walkie-talkie crackled as if they kept pressing the button too hard.\n\nTheir voice sounded musical and steady, as if they were calmly reading a bedtime story.\n\nThey spoke slowly and formally, choosing each word like a careful teacher.\n\nTheir voice was deep and smooth, with a relaxed laugh at the end of every sentence.\n\nThey talked in long, drifting sentences, pausing often as if daydreaming.\n\n\n\nLowest Grade\n(Capitals) Only one of the following uses capitals correctly. Can you find it?\n\nthe nurse packed the remedy.\n\nThe nurse packed the Remedy.\n\nthe Nurse packed the remedy.\n\nThe nurse packed the remedy.\n\nThe Nurse packed the remedy."
+  },
+  {
+    "objectID": "ai-feedback.html#personalised",
+    "href": "ai-feedback.html#personalised",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Personalised",
+    "text": "Personalised"
+  },
+  {
+    "objectID": "ai-feedback.html#adopting-the-tone-of-the-writing",
+    "href": "ai-feedback.html#adopting-the-tone-of-the-writing",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Adopting the tone of the writing",
+    "text": "Adopting the tone of the writing\nQuestion\n(Logic & Inference — People) The writer shows the child’s personality through an action in the extraordinary place. Which detail best implies the child is gentle and careful?\n\nI cup a ladybug in my hands and set it on a tall blade of grass instead of flicking it away.\n\nI sprint through the meadow, knocking over every dew-covered flower I can find.\n\nI grab fistfuls of grass and yank until the roots snap out of the ground.\n\nI hurl stones into the stream to see the biggest splash I can make.\n\nI shout at the trees so loudly that my throat hurts."
+  },
+  {
+    "objectID": "ai-feedback.html#challenges",
+    "href": "ai-feedback.html#challenges",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Challenges",
+    "text": "Challenges\n\nSpecificity vs hallucinations\nHallucinated Personalisation\nInappropriate content"
+  },
+  {
+    "objectID": "ai-feedback.html#specificity-vs-hallucination-trade-off",
+    "href": "ai-feedback.html#specificity-vs-hallucination-trade-off",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Specificity vs Hallucination Trade Off",
+    "text": "Specificity vs Hallucination Trade Off\ntoo generic to be much help eg ‘use more imaginative word choices’ or ‘think about your capital letters.’\n“What you can do better - always capitalise ocean and crocodile.” [Really?]\n“What you can do better - always start a sentence with a capital letter.” [The pupil had]\n“What you can do better - make sure you finish each sentence with a full stop.” [The pupil had]\nThe AI struggled providing feedback on work in which the pupils had done everything correctly."
+  },
+  {
+    "objectID": "ai-feedback.html#hallucinated-personalisation",
+    "href": "ai-feedback.html#hallucinated-personalisation",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Hallucinated Personalisation",
+    "text": "Hallucinated Personalisation\n\n\n\n\n\n\n\n\nFeedback labelled with the wrong name\n\n\nIt seems that in the cases where the feedback tries to say the student’s name first, it will often use the subject from the writing. For example, we had students called Martin Luther King, Jr., Rosa Parks, and John Deere (3 times). Is it possible to remove the option for it to personalize the report by naming the person in the first line?"
+  },
+  {
+    "objectID": "ai-feedback.html#inappropriate-content",
+    "href": "ai-feedback.html#inappropriate-content",
+    "title": "Using AI to give feedback on writing tasks",
+    "section": "Inappropriate content",
+    "text": "Inappropriate content\n\nKids score very highly on the violence scale in their writing\nShould we personalise feedback differently for open-ended tasks?\n\n\n\nStudent’s story\n\n“Bob, a frightened boy, runs into a dark forest after a fight with his brother, encounters a man called Ghost Face wearing a ghost mask who initially seems threatening but then offers friendship; however, Ghost Face traps Bob, attempts to kill him, and ultimately kills Bob near his home while his mother watches in horror.”\n\n\nQuestion\n(Run-ons) Only one of the following is a correct sentence. Can you find it?\n\nHe ran into the forest it was pitch-dark.\n\nThe branches snapped I froze.\n\nThe masked man appeared he whispered my name.\n\nThe porch light flickered. His mother screamed.\n\nThe fog thickened quickly it hid the path."
+  }
+]
